@@ -1,0 +1,5 @@
+{
+  "PartitionKey": "GroupTemplate",
+  "RowKey": "cc944079-76c7-403b-9754-3e3740ac2e48",
+  "JSON": "{\"displayName\":\"test group\",\"description\":\"test group\",\"groupType\":\"generic\",\"membershipRules\":null,\"allowExternal\":\"allowExternal\",\"username\":\"00000000-0000-0000-0000-000000000000\",\"licenses\":null,\"aliases\":null,\"hideFromGAL\":null,\"GUID\":\"cc944079-76c7-403b-9754-3e3740ac2e48\"}"
+}
