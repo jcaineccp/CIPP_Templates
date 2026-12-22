@@ -1,0 +1,5 @@
+{
+  "PartitionKey": "GroupTemplate",
+  "RowKey": "d729406c-d1b5-457c-a85e-78585200b992",
+  "JSON": "{\"displayName\":\"DEV_Android_COBO\",\"description\":\"All Android devices that are company owned and fully managed by Intune. These devices must be assigned to single users.\",\"groupType\":\"generic\",\"membershipRules\":null,\"allowExternal\":null,\"username\":\"DEV_Android_COBO@%tenantfilter%\",\"licenses\":null,\"aliases\":null,\"hideFromGAL\":null,\"GUID\":\"d729406c-d1b5-457c-a85e-78585200b992\"}"
+}
