@@ -1,0 +1,5 @@
+{
+  "PartitionKey": "GroupTemplate",
+  "RowKey": "f0a0b2ae-f087-49a3-a657-c53f11b00d2c",
+  "JSON": "{\"displayName\":\"APP_BusinessPremium\",\"description\":null,\"groupType\":\"dynamic\",\"membershipRules\":\"(user.assignedPlans -any (assignedPlan.servicePlanId -eq \\\"bfc1bbd9-981b-4f71-9b82-17c35fd0e2a4\\\" -and assignedPlan.capabilityStatus -eq \\\"Enabled\\\"))\",\"allowExternal\":null,\"username\":\"APP_BusinessPremium@%tenantfilter%\",\"licenses\":null,\"aliases\":null,\"hideFromGAL\":null,\"GUID\":\"f0a0b2ae-f087-49a3-a657-c53f11b00d2c\"}"
+}
