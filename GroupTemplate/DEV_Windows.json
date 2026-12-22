@@ -1,0 +1,5 @@
+{
+  "PartitionKey": "GroupTemplate",
+  "RowKey": "14c8559e-1a19-4587-83e9-86ca77da2f28",
+  "JSON": "{\"displayName\":\"DEV_Windows\",\"description\":\"All Windows Devices managed by Intune\",\"groupType\":\"generic\",\"membershipRules\":null,\"allowExternal\":null,\"username\":\"DEV_Windows@%tenantfilter%\",\"licenses\":null,\"aliases\":null,\"hideFromGAL\":null,\"GUID\":\"14c8559e-1a19-4587-83e9-86ca77da2f28\"}"
+}
